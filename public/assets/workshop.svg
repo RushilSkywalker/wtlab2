@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 339" fill="none">
+  <defs>
+    <pattern id="points" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.4" fill="#55719c"/>
+    </pattern>
+    <path id="spark" d="M0-10Q1 0 10 0Q1 1 0 10Q-1 1-10 0Q-1-1 0-10" fill="#fff6ee"/>
+    <path id="key" d="M0 0h12v10H0z"/>
+    <g id="row">
+      <use href="#key"/><use href="#key" x="16"/><use href="#key" x="32"/>
+      <use href="#key" x="48"/><use href="#key" x="64"/><use href="#key" x="80"/>
+      <use href="#key" x="96"/><use href="#key" x="112"/><use href="#key" x="128"/>
+      <use href="#key" x="144"/>
+    </g>
+  </defs>
+  <path fill="url(#points)" d="M-6 80H96v102H-6zm298 87h110v113H292z"/>
+  <g stroke="#6981a5" stroke-width="1.4" stroke-dasharray="4 6">
+    <path d="M0 228 64 196V61l81-44 57 32M245 314l123-65v-95l44-23M284 54l36-18 74 38"/>
+  </g>
+  <circle cx="64" cy="61" r="4" fill="#f76876"/>
+  <circle cx="368" cy="154" r="4" fill="#f76876"/>
+  <path d="m22 229 181 98 158-85-180-92z" fill="#0b162d"/>
+  <!-- Laptop lid and editor -->
+  <g stroke-linejoin="round">
+    <path d="m125 41 9-5q5-3 12 1l187 98q7 4 5 13l-20 106-9 5z" fill="#8ca6cf"/>
+    <path d="m121 51-21 106 207 109 22-114q2-10-8-15L134 40q-11-5-13 11" fill="#263f67" stroke="#bed6ff" stroke-width="2.5"/>
+    <g transform="matrix(1 .52 -.183 1 133 54)">
+      <rect width="184" height="101" rx="3" fill="#f8f2e9"/>
+      <path fill="#e23c56" d="M3 0h178q3 0 3 3v13H0V3q0-3 3-3"/>
+      <g fill="#fff1e5"><circle cx="9" cy="8" r="2.4"/><circle cx="17" cy="8" r="2.4"/><circle cx="25" cy="8" r="2.4"/></g>
+      <g stroke-width="7" stroke-linecap="round">
+        <path d="m71 43-17 15 17 15m41-30 17 15-17 15" stroke="#162949"/>
+        <path d="M99 36 84 80" stroke="#d82f4c"/>
+      </g>
+    </g>
+    <!-- Base and keyboard -->
+    <path d="M21 198v10q0 5 7 9l184 97q11 6 24 0l77-41q4-2 4-8v-9z" fill="#8ca6cf" stroke="#bed6ff" stroke-width="2"/>
+    <path d="m103 156-78 39q-9 5 1 10l188 99q9 5 20 0l80-42q6-4-1-7l-193-99q-8-4-17 0" fill="#e2edff" stroke="#fffaf1" stroke-width="2"/>
+    <g transform="matrix(1 .524 -.96 .49 125 170)" fill="#263f67">
+      <use href="#row"/><use href="#row" y="14"/><use href="#row" y="28"/>
+      <path d="M0 42h19v10H0zm23 0h14v10H23zm18 0h74v10H41zm78 0h14v10h-14zm18 0h19v10h-19z"/>
+      <rect x="48" y="58" width="60" height="21" rx="2" fill="#b1c7e8" stroke="#8ca6cf"/>
+    </g>
+    <path d="m48 215 19 10m8 4 6 3" stroke="#334e75" stroke-linecap="round" stroke-width="3"/>
+    <!-- Floating component -->
+    <g transform="translate(55 121) skewY(27)">
+      <rect x="6" y="-4" width="77" height="61" rx="7" fill="#fd9aa4"/>
+      <rect width="77" height="61" rx="7" fill="#d92e4c"/>
+      <path d="M15 16h31M15 30h11m9 0h25M15 44h23" stroke="#fff7ed" stroke-width="5" stroke-linecap="round"/>
+    </g>
+    <path d="m289 66 28 15 28-15v13l-28 15-28-15z" fill="#b71f42"/>
+    <path d="m289 66 28-15 28 15-28 15z" fill="#ff6a79"/>
+    <path d="m289 47 28 15 28-15v10l-28 15-28-15z" fill="#e13855"/>
+    <path d="m289 47 28-15 28 15-28 15z" fill="#ffd1cc"/>
+  </g>
+  <use href="#spark" x="39" y="93"/><use href="#spark" x="356" y="108"/>
+  <use href="#spark" transform="translate(240 41) scale(.65)"/>
+  <use href="#spark" transform="translate(98 280) scale(1.45)"/>
+  <circle cx="307" cy="301" r="3" fill="#bed6ff"/>
+  <circle cx="74" cy="257" r="2.5" fill="#ff647b"/>
+</svg>
